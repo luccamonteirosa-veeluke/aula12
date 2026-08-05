@@ -7,4 +7,7 @@ m1.status();
 
 Caminhao cam1= new Caminhao("Actros" , "mercedes" , 4 );
 cam1.status();
+
+ Bicicleta b1 = new Bicicleta("beach cruiser" , "Blitz" , "Aro 29");
+ b1.status();
 }
